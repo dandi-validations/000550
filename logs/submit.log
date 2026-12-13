@@ -1,0 +1,140 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T04:33:15+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T04:33:15+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000550 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000550 --output ./derivatives bash './code/run.sh' '.' '000550' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000550/draft/dandiset.yaml?versionId=ap853UMXR.hYE6UYxNEpcHKIwsM2KCMY'"...
+2026-12-13T04:33:15+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000550 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xBi-100kHz-006/sub-Fig6-5xBi-100kHz-006_ses-BPAE-5xBipolar-100kHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xBi-0,83MHz-08/sub-Fig6-5xBi-0,83MHz-08_ses-BPAE-5xBipolar-0,83MHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xBi-0,83MHz-13/sub-Fig6-5xBi-0,83MHz-13_ses-BPAE-5xBipolar-0,83MHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xBi-100kHz-06/sub-Fig6-5xBi-100kHz-06_ses-BPAE-5xBipolar-100kHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xBi-0,83MHz-11/sub-Fig6-5xBi-0,83MHz-11_ses-BPAE-5xBipolar-0,83MHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xBi-100kHz-11/sub-Fig6-5xBi-100kHz-11_ses-BPAE-5xBipolar-100kHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xBi-10kHz-03/sub-Fig6-5xBi-10kHz-03_ses-BPAE-5xBipolar-10kHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xBi-10kHz-10/sub-Fig6-5xBi-10kHz-10_ses-BPAE-5xBipolar-10kHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xBi-10kHz-09/sub-Fig6-5xBi-10kHz-09_ses-BPAE-5xBipolar-10kHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xUni-100kHz-005/sub-Fig6-5xUni-100kHz-005_ses-BPAE-5xUnipolar-100kHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xUni-0,83MHz-10/sub-Fig6-5xUni-0,83MHz-10_ses-BPAE-5xUnipolar-0,83MHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xUni-0,83MHz-02/sub-Fig6-5xUni-0,83MHz-02_ses-BPAE-5xUnipolar-0,83MHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xUni-100kHz-12/sub-Fig6-5xUni-100kHz-12_ses-BPAE-5xUnipolar-100kHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xUni-100kHz-05/sub-Fig6-5xUni-100kHz-05_ses-BPAE-5xUnipolar-100kHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xUni-10kHz-04/sub-Fig6-5xUni-10kHz-04_ses-BPAE-5xUnipolar-10kHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xUni-10kHz-01/sub-Fig6-5xUni-10kHz-01_ses-BPAE-5xUnipolar-10kHz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000550/sub-Fig6-5xUni-10kHz-09/sub-Fig6-5xUni-10kHz-09_ses-BPAE-5xUnipolar-10kHz_image.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 17)
+Registered 17 of 17 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000550 (--missing-file-content=stream, -J 8) ===
+2026-12-13 04:33:23,712 [    INFO] Validating 17 files
+2026-12-13 04:33:36,362 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:37,195 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:37,687 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:37,700 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:37,729 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:37,783 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:37,927 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:38,256 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:55,827 [    INFO] [1/17] sub-Fig6-5xBi-10kHz-10/sub-Fig6-5xBi-10kHz-10_ses-BPAE-5xBipolar-10kHz_image.nwb: OK
+2026-12-13 04:33:55,955 [    INFO] [2/17] sub-Fig6-5xBi-10kHz-03/sub-Fig6-5xBi-10kHz-03_ses-BPAE-5xBipolar-10kHz_image.nwb: OK
+2026-12-13 04:33:56,153 [    INFO] [3/17] sub-Fig6-5xUni-100kHz-005/sub-Fig6-5xUni-100kHz-005_ses-BPAE-5xUnipolar-100kHz_image.nwb: OK
+2026-12-13 04:33:56,439 [    INFO] [4/17] sub-Fig6-5xBi-100kHz-006/sub-Fig6-5xBi-100kHz-006_ses-BPAE-5xBipolar-100kHz_image.nwb: OK
+2026-12-13 04:33:59,122 [    INFO] [5/17] sub-Fig6-5xBi-100kHz-06/sub-Fig6-5xBi-100kHz-06_ses-BPAE-5xBipolar-100kHz_image.nwb: OK
+2026-12-13 04:34:00,855 [    INFO] [6/17] sub-Fig6-5xUni-0,83MHz-02/sub-Fig6-5xUni-0,83MHz-02_ses-BPAE-5xUnipolar-0,83MHz_image.nwb: OK
+2026-12-13 04:34:00,981 [    INFO] [7/17] sub-Fig6-5xUni-0,83MHz-10/sub-Fig6-5xUni-0,83MHz-10_ses-BPAE-5xUnipolar-0,83MHz_image.nwb: OK
+2026-12-13 04:34:01,042 [    INFO] [8/17] sub-Fig6-5xUni-10kHz-01/sub-Fig6-5xUni-10kHz-01_ses-BPAE-5xUnipolar-10kHz_image.nwb: OK
+2026-12-13 04:34:17,282 [    INFO] [9/17] sub-Fig6-5xUni-100kHz-12/sub-Fig6-5xUni-100kHz-12_ses-BPAE-5xUnipolar-100kHz_image.nwb: OK
+2026-12-13 04:34:19,946 [    INFO] [10/17] sub-Fig6-5xBi-100kHz-11/sub-Fig6-5xBi-100kHz-11_ses-BPAE-5xBipolar-100kHz_image.nwb: OK
+2026-12-13 04:34:20,355 [    INFO] [11/17] sub-Fig6-5xBi-0,83MHz-08/sub-Fig6-5xBi-0,83MHz-08_ses-BPAE-5xBipolar-0,83MHz_image.nwb: OK
+2026-12-13 04:34:21,204 [    INFO] [12/17] sub-Fig6-5xBi-0,83MHz-13/sub-Fig6-5xBi-0,83MHz-13_ses-BPAE-5xBipolar-0,83MHz_image.nwb: OK
+2026-12-13 04:34:21,681 [    INFO] [13/17] sub-Fig6-5xUni-10kHz-04/sub-Fig6-5xUni-10kHz-04_ses-BPAE-5xUnipolar-10kHz_image.nwb: OK
+2026-12-13 04:34:21,858 [    INFO] [14/17] sub-Fig6-5xUni-10kHz-09/sub-Fig6-5xUni-10kHz-09_ses-BPAE-5xUnipolar-10kHz_image.nwb: OK
+2026-12-13 04:34:24,971 [    INFO] [15/17] sub-Fig6-5xBi-10kHz-09/sub-Fig6-5xBi-10kHz-09_ses-BPAE-5xBipolar-10kHz_image.nwb: OK
+2026-12-13 04:34:25,708 [    INFO] [16/17] sub-Fig6-5xUni-100kHz-05/sub-Fig6-5xUni-100kHz-05_ses-BPAE-5xUnipolar-100kHz_image.nwb: OK
+2026-12-13 04:34:42,533 [    INFO] [17/17] sub-Fig6-5xBi-0,83MHz-11/sub-Fig6-5xBi-0,83MHz-11_ses-BPAE-5xBipolar-0,83MHz_image.nwb: OK
+2026-12-13 04:34:43,619 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 17
+By severity:
+  INFO: 17
+By validator:
+  dandi: 17
+By standard:
+  DANDI-LAYOUT: 17
+2026-12-13 04:34:43,620 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.33.21Z-4133.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 04:34:44,362 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.34.44Z-9740.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000550/000550/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000550/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T04:34:47+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000550 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000550 --output ./derivatives bash './code/run.sh' '.' '000550' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000550/draft/dandiset.yaml?versionId=ap853UMXR.hYE6UYxNEpcHKIwsM2KCMY'
+Log files location: ./logs/duct_
+Wall Clock Time: 91.848 sec
+Memory Peak Usage (RSS): 2.4 GB
+Memory Average Usage (RSS): 1.9 GB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 81.2 GB
+Memory Peak Percentage: 13.60%
+Memory Average Percentage: 10.65%
+CPU Peak Usage: 497.70%
+Average CPU Usage: 177.34%
+
